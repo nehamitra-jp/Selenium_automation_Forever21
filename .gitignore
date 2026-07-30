@@ -1,0 +1,32 @@
+# Compiled class files
+target/
+*.class
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test output / reports
+test-output/
+surefire-reports/
+*.log
+
+# WebDriver binaries (if downloaded manually)
+chromedriver
+chromedriver.exe
+
+# Environment / secrets
+.env
